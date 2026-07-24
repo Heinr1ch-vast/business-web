@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | Revenue Launch Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Revenue Launch Studio</a>
+      <nav class="site-nav">
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#contact">Lead Form</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container checkout-shell">
+      <div class="checkout-copy">
+        <p class="eyebrow">Secure checkout</p>
+        <h1>Start your paid offer</h1>
+        <p>Choose a plan, review your monthly investment, and send the buyer to a payment-ready checkout path.</p>
+      </div>
+
+      <article class="checkout-card">
+        <h2 id="planName">Growth Plan</h2>
+        <p id="planPrice" class="pricing-price">$149<span>/mo</span></p>
+        <label>
+          Select plan
+          <select id="checkoutPlan">
+            <option value="Starter">Starter — $49/mo</option>
+            <option value="Growth" selected>Growth — $149/mo</option>
+            <option value="Authority">Authority — $299/mo</option>
+          </select>
+        </label>
+        <p class="checkout-note">This checkout template is ready for a real Stripe Payment Link or hosted checkout URL.</p>
+        <a id="checkoutButton" class="btn primary" href="https://buy.stripe.com/your-payment-link" target="_blank" rel="noreferrer">Pay now</a>
+
+        <form id="paymentMethodForm" class="payment-method-form" novalidate>
+          <h3>Payment method</h3>
+          <label>
+            Select payment method
+            <select name="paymentMethod" required>
+              <option value="">Choose one</option>
+              <option value="Visa" selected>Visa</option>
+              <option value="Mastercard">Mastercard</option>
+              <option value="American Express">American Express</option>
+              <option value="Bank Transfer">Bank Transfer</option>
+            </select>
+          </label>
+          <label>
+            Cardholder name
+            <input type="text" name="cardholderName" placeholder="Jane Doe" required />
+          </label>
+          <label>
+            Card number
+            <input type="text" name="cardNumber" inputmode="numeric" placeholder="4242 4242 4242 4242" required />
+          </label>
+          <label>
+            Expiry date
+            <input type="text" name="expiryDate" placeholder="MM/YY" required />
+          </label>
+          <label>
+            CVV
+            <input type="text" name="cvv" inputmode="numeric" placeholder="123" required />
+          </label>
+          <button class="btn primary" type="submit">Save payment method</button>
+          <p id="paymentMethodResponse" class="form-response" aria-live="polite"></p>
+        </form>
+
+        <form id="bankAccountForm" class="bank-account-form" novalidate>
+          <h3>Bank account details</h3>
+          <label>
+            Account holder name
+            <input type="text" name="accountHolderName" placeholder="Jane Doe" required />
+          </label>
+          <label>
+            Bank name
+            <input type="text" name="bankName" placeholder="Bank of America" required />
+          </label>
+          <label>
+            Account number
+            <input type="text" name="accountNumber" inputmode="numeric" placeholder="123456789" required />
+          </label>
+          <label>
+            Routing number
+            <input type="text" name="routingNumber" inputmode="numeric" placeholder="021000021" required />
+          </label>
+          <label>
+            Account type
+            <select name="accountType" required>
+              <option value="">Choose one</option>
+              <option value="checking">Checking</option>
+              <option value="savings">Savings</option>
+            </select>
+          </label>
+          <label>
+            Country
+            <input type="text" name="country" placeholder="United States" required />
+          </label>
+          <button class="btn primary" type="submit">Save bank account</button>
+          <p id="bankAccountResponse" class="form-response" aria-live="polite"></p>
+        </form>
+      </article>
+    </div>
+  </main>
+
+  <script src="checkout.js"></script>
+</body>
+</html>

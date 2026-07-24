@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Launch a revenue-ready business website that captures leads and turns traffic into booked clients." />
+  <title>Revenue Launch Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">Revenue Launch Studio</a>
+      <button class="nav-toggle" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav">
+        <a href="#offers">Offers</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#process">Process</a>
+        <a href="#chat">Chat</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Simple website. Clear offer. Real conversions.</p>
+          <h1>Turn your website into a revenue machine.</h1>
+          <p class="lead">Publish a premium one-page website that sells a service, captures leads, and gives your business a clear path to recurring income.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#pricing">View Plans</a>
+            <a class="btn secondary" href="#contact">Get a Free Audit</a>
+          </div>
+          <ul class="hero-points">
+            <li>High-converting offer positioning</li>
+            <li>Lead capture built into every page</li>
+            <li>Mobile-ready and publishable in days</li>
+          </ul>
+        </div>
+
+        <aside class="hero-card">
+          <div class="stat-row">
+            <div>
+              <strong>3x</strong>
+              <span>more clear calls-to-action</span>
+            </div>
+            <div>
+              <strong>24h</strong>
+              <span>to launch a first offer</span>
+            </div>
+          </div>
+          <div class="mini-offer">
+            <span>Most popular</span>
+            <h2>Growth Website Package</h2>
+            <p class="price-tag">$149 <small>/ month</small></p>
+            <p id="leadCount" class="lead-count">0 active inquiries</p>
+            <ul>
+              <li>One premium landing page</li>
+              <li>Lead capture form</li>
+              <li>1 client acquisition funnel</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="offers">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Why this works</p>
+          <h2>Built to collect leads and close offers</h2>
+        </div>
+        <div class="grid cards">
+          <article class="card">
+            <h3>Clear positioning</h3>
+            <p>Visitors understand your service, your outcome, and the next step within seconds.</p>
+          </article>
+          <article class="card">
+            <h3>Offer-first layout</h3>
+            <p>Pricing, benefits, and proof are shown above the fold to reduce friction and improve conversions.</p>
+          </article>
+          <article class="card">
+            <h3>Persistent lead capture</h3>
+            <p>Every inquiry is stored locally in the browser so you can review and follow up with prospects.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section accent" id="pricing">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Pricing</p>
+          <h2>Choose an offer for your next revenue push</h2>
+        </div>
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <h3>Starter</h3>
+            <p class="pricing-price">$49<span>/mo</span></p>
+            <ul>
+              <li>1 lead page</li>
+              <li>Contact capture form</li>
+              <li>Basic analytics-ready setup</li>
+            </ul>
+            <a href="checkout.html" class="btn secondary">Start small</a>
+          </article>
+
+          <article class="pricing-card featured">
+            <div class="badge">Best value</div>
+            <h3>Growth</h3>
+            <p class="pricing-price">$149<span>/mo</span></p>
+            <ul>
+              <li>Premium one-page funnel</li>
+              <li>Offer-specific copy</li>
+              <li>Lead follow-up workflow</li>
+            </ul>
+            <a href="checkout.html" class="btn primary">Buy this plan</a>
+          </article>
+
+          <article class="pricing-card">
+            <h3>Authority</h3>
+            <p class="pricing-price">$299<span>/mo</span></p>
+            <ul>
+              <li>Multi-step funnel</li>
+              <li>Premium trust sections</li>
+              <li>Conversion optimization support</li>
+            </ul>
+            <a href="checkout.html" class="btn secondary">Go premium</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">How to monetize it</p>
+          <h2>Three ways your app earns after publishing</h2>
+        </div>
+        <div class="grid cards">
+          <article class="card">
+            <h3>1. Sell a service</h3>
+            <p>Position the site as a premium offer for local businesses that need a sharper online presence and lead capture.</p>
+          </article>
+          <article class="card">
+            <h3>2. Offer subscriptions</h3>
+            <p>Publish a recurring monthly plan for updates, CRM follow-up, and ongoing optimization.</p>
+          </article>
+          <article class="card">
+            <h3>3. Capture direct leads</h3>
+            <p>Use the lead forms to book calls and convert prospects into paying clients without complex infrastructure.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">Book a free audit</p>
+          <h2>Tell us what you want to sell</h2>
+          <p>Share your business goal, target customer, and preferred offer. This form stores your lead request locally so you can review it later.</p>
+        </div>
+        <form id="leadForm" class="contact-form" novalidate>
+          <label>
+            Business name
+            <input type="text" name="businessName" placeholder="Your company or brand" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Offer goal
+            <select name="offerGoal" required>
+              <option value="">Choose one</option>
+              <option value="lead generation">Lead generation</option>
+              <option value="product sales">Product sales</option>
+              <option value="service booking">Service booking</option>
+            </select>
+          </label>
+          <label>
+            Monthly budget
+            <input type="text" name="budget" placeholder="Example: $149/month" required />
+          </label>
+          <button class="btn primary" type="submit">Request my audit</button>
+          <p id="leadResponse" class="form-response" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section chat" id="chat">
+      <div class="container">
+        <div class="chat-header">
+          <h2>Quick chat preview</h2>
+          <p>Leave a note and the page will respond with a simple follow-up message using the built-in browser interaction.</p>
+        </div>
+        <div class="chat-panel">
+          <div id="chatMessages" class="chat-messages" aria-live="polite"></div>
+          <form id="chatForm" class="chat-form">
+            <label class="sr-only" for="chatInput">Type your message</label>
+            <textarea id="chatInput" name="message" rows="2" placeholder="What kind of offer do you want to publish?" required></textarea>
+            <div class="chat-actions">
+              <button class="btn primary" type="submit">Send</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="dashboard">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Lead dashboard</p>
+          <h2>Review your saved inquiries</h2>
+        </div>
+        <div class="dashboard-panel">
+          <div class="dashboard-header">
+            <strong id="dashboardTotal">0 saved inquiries</strong>
+            <span>Stored in your browser for quick follow-up</span>
+          </div>
+          <div id="leadList" class="lead-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">FAQ</p>
+          <h2>Questions buyers ask before they buy</h2>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>Will this website make money right away?</summary>
+            <p>It can start earning by selling a clear offer, collecting leads, and booking calls for a premium service.</p>
+          </details>
+          <details>
+            <summary>Can I publish this without a large development team?</summary>
+            <p>Yes. This is a lightweight static site that can be published quickly on a typical hosting platform.</p>
+          </details>
+          <details>
+            <summary>What is the best way to turn traffic into revenue?</summary>
+            <p>Pair the page with one focused offer, one clear CTA, and a simple lead capture form to start collecting buyer intent.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Proof</p>
+          <h2>What buyers notice fast</h2>
+        </div>
+        <div class="grid testimonials-grid">
+          <blockquote>
+            <p>“The offer was obvious, the pricing was easy to understand, and the call-to-action made it simple to move forward.”</p>
+            <cite>Jason Hughes, Service Founder</cite>
+          </blockquote>
+          <blockquote>
+            <p>“This is exactly the kind of page a small business can publish to start collecting real inquiries.”</p>
+            <cite>Amira Lewis, E-commerce Operator</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Revenue Launch Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
